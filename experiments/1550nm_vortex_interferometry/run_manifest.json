@@ -1,0 +1,25 @@
+{
+  "verification_dates": ["2026-12-07", "2026-12-08"],
+  "software": "Ansys Zemax OpticStudio 2024 R1 Premium",
+  "wavelength_nm": 1550,
+  "transmission_model": {
+    "input": "1550nm-Michelson-Transmission.zmx",
+    "analysis": "non-sequential geometric paths",
+    "detector_object": 11,
+    "a_arm_detector_power_w": 0.235118,
+    "b_arm_detector_power_w": 0.235632,
+    "both_arms_detector_power_w": 0.470750
+  },
+  "coherent_model": {
+    "input": "1550nm-Michelson-Coherent-LG1.zmx",
+    "source_generator": "../../scripts/optics/generate_michelson_lg1_source.py",
+    "source": "Ideal phase-encoded single vortex",
+    "detector_object": 5,
+    "detector_size_mm": [3.1, 3.1],
+    "detector_pixels": [256, 256],
+    "image_centroid_separation_mm": 0.5024,
+    "splitter_coating": "I.50",
+    "polarization_flag": 0,
+    "figure": "1550nm-Michelson-Zemax-Detector.png"
+  }
+}

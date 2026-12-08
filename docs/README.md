@@ -17,6 +17,7 @@
 | 查设计分析 | [reports/design/](reports/README.md#design设计分析) | 结构、参数和设计论证 |
 | 查元胞形状与版图扩展 | [七类形状说明](reports/design/2026-10-14_超表面元胞形状分类与版图工作流扩展说明.md) | 基本轮廓、超胞组合、文献依据、原创示意图及工作流接口建议 |
 | 查仿真结果 | [reports/simulation/](reports/README.md#simulation仿真与结果) | COMSOL 模型、结果与复现说明 |
+| 表征 1550 nm 涡旋光 | [两套干涉光路](reports/fabrication/2026-12-08_1550nm涡旋超透镜干涉表征.md) · [Zemax AI 操作笔记](guides/AI_Zemax涡旋光干涉表征工作流.md) | 光路搭建、分束相位和迈克尔逊相干验证 |
 | 查加工汇报 | [reports/fabrication/](reports/README.md#fabrication加工与汇报) | 工艺提纲、讲稿和汇报材料 |
 | 查文献统计 | [reports/literature/](reports/README.md#literature文献分析) | 文献案例统计与专题汇总 |
 | 查文献分类与编号 | [文献多维分类](../literature/多维分类索引.md) | 材料、波段、主题、用途和期刊级别的独立视图 |
